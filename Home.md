@@ -4,6 +4,8 @@
 
 Meerkat works to deliver your AWS CodePipeline status and AWS CloudWatch Alarms to your Discord channel.
 
+## AWS Code Pipeline Notifications.
+
 Where Meerkat shines is when it listens to AWS Code Pipeline Life Cycle Events. Meerkat tracks each action for pipeline execution. In the case of a pipeline failure, Meerkat will run off and fetch helpful troubleshooting data before sending you an easily readable notification. 
 
 To reduce noise pipeline action events are intentionally filtered so you will only receive one message per pipeline execution.
